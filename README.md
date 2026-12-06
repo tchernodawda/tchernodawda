@@ -11,9 +11,7 @@
 
 </div> -->
 
-Hi, i'm Thierno /tʃɛʁno/.<br />
-I'm fascinated by how technology can help us understand and interact with the world. I enjoy exploring new ideas, experimenting with technologies, and turning concepts into things that work.
-My interests lie at the intersection of AI research, software engineering, and data. I'm particularly curious about how intelligent systems can become more capable and efficient, and how AI can better serve different languages and communities.<br />
+Hi, i'm Thierno /tʃɛʁno/. I'm fascinated by how technology can help us understand and interact with the world. My interests lie at the intersection of AI research, software engineering, and data. I'm particularly curious about how intelligent systems can become more capable and efficient, and how AI can better serve different languages and communities.<br />
 
 <p align="center">
   <a href="https://tchernodawda.com/">me</a>
