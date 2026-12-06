@@ -21,7 +21,7 @@
 
 Hi, i'm Thierno /tʃɛʁno/. I'm fascinated by how technology can help us understand and interact with the world. My interests lie at the intersection of AI research, software engineering, and data. I'm particularly curious about how intelligent systems can become more capable and efficient, and how AI can better serve different languages and communities.<br />
 
-#### Toolbox
+<!-- #### Toolbox
 ![Python](https://img.shields.io/badge/Python-161b22?style=flat-square&logo=python&logoColor=8B949E)
 ![Java](https://img.shields.io/badge/Java-161b22?style=flat-square&logo=openjdk&logoColor=8B949E)
 ![JavaScript](https://img.shields.io/badge/JavaScript-161b22?style=flat-square&logo=javascript&logoColor=8B949E)
@@ -57,7 +57,7 @@ Hi, i'm Thierno /tʃɛʁno/. I'm fascinated by how technology can help us unders
 ![Jupyter](https://img.shields.io/badge/Jupyter-161b22?style=flat-square&logo=jupyter&logoColor=8B949E)
 ![NiFi](https://img.shields.io/badge/NiFi-161b22?style=flat-square&logo=apache&logoColor=8B949E)
 ![Flink](https://img.shields.io/badge/Flink-161b22?style=flat-square&logo=apacheflink&logoColor=8B949E)
-![LangChain](https://img.shields.io/badge/LangChain-161b22?style=flat-square&logo=langchain&logoColor=8B949E)
+![LangChain](https://img.shields.io/badge/LangChain-161b22?style=flat-square&logo=langchain&logoColor=8B949E) -->
 
 ---
 <img src="https://github-readme-stats-tchernodawda.vercel.app/api?username=tchernodawda&show_icons=true&theme=github_dark&hide_border=true&title_color=8B949E&icon_color=8B949E&text_color=8B949E&bg_color=0d1117&include_all_commits=true&count_private=true&cache_seconds=86400&rank_icon=github&hide_title=false" width="49%" /><img src="https://github-readme-streak.onrender.com/?user=tchernodawda&theme=github-dark-blue&hide_border=true&ring=8B949E&fire=8B949E&currStreakLabel=8B949E&cache_seconds=86400" width="49%"/>
