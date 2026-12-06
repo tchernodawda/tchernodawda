@@ -19,10 +19,10 @@
   <a href="https://gallery.tchernodawda.com/">gallery</a>
 </p>
 
-Hi, i'm Thierno /tʃɛʁno/. <br />
-I'm fascinated by how technology can help us understand and interact with the world.<br /> 
-My interests lie at the intersection of AI research, software engineering, and data. <br />
-I'm particularly curious about how intelligent systems can become more capable and efficient,<br />
+Hi, i'm Thierno /tʃɛʁno/.
+I'm fascinated by how technology can help us understand and interact with the world.
+My interests lie at the intersection of AI research, software engineering, and data. 
+I'm particularly curious about how intelligent systems can become more capable and efficient,
 and how AI can better serve different languages and communities.<br />
 
 <!-- #### Toolbox
