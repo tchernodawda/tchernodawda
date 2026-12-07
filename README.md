@@ -12,14 +12,16 @@
 </div> -->
 
 <p align="left">
-  <a href="https://tchernodawda.com/">me</a>
-  ·
-  <a href="https://tchernodawda.com/blog/">blog</a>
-  ·
-  <a href="https://gallery.tchernodawda.com/">gallery</a>
+  <samp>
+    <a href="https://tchernodawda.com/">me</a>
+    ·
+    <a href="https://tchernodawda.com/blog/">blog</a>
+    ·
+    <a href="https://gallery.tchernodawda.com/">gallery</a>
+  </samp>
 </p>
 
-Hi, i'm Thierno /tʃɛʁno/.
+<!-- Hi, i'm Thierno /tʃɛʁno/. -->
 I'm fascinated by how technology can help us understand and interact with the world.
 My interests lie at the intersection of AI research, software engineering, and data. 
 I'm particularly curious about how intelligent systems can become more capable and efficient,
