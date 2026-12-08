@@ -21,7 +21,7 @@
   </samp>
 </p>
 
-<div>
+<div style="display: flex">
 
 <samp width="49%">
 
