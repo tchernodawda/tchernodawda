@@ -20,6 +20,14 @@
     <a href="https://gallery.tchernodawda.com/">gallery</a>
   </samp>
 </p>
+<div>
+
+<!-- Hi, i'm Thierno /tʃɛʁno/. -->
+> I'm fascinated by how technology can help us understand and interact with the world. My interests lie at the intersection of AI research, software engineering, and data. I'm particularly curious about how intelligent systems can become more capable and efficient, and how AI can better serve different languages and communities.<br />
+
+<img src="https://github-readme-stats-tchernodawda.vercel.app/api?username=tchernodawda&show_icons=true&theme=github_dark&hide_border=true&title_color=8B949E&icon_color=8B949E&text_color=8B949E&bg_color=0d1117&include_all_commits=true&count_private=true&cache_seconds=86400&rank_icon=github&hide_title=false" width="49%" />
+
+</div>
 
 <!-- Hi, i'm Thierno /tʃɛʁno/. -->
 > I'm fascinated by how technology can help us understand and interact with the world. My interests lie at the intersection of AI research, software engineering, and data. I'm particularly curious about how intelligent systems can become more capable and efficient, and how AI can better serve different languages and communities.<br />
