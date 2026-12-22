@@ -65,7 +65,7 @@
 ![Flink](https://img.shields.io/badge/Flink-161b22?style=flat-square&logo=apacheflink&logoColor=8B949E)
 ![LangChain](https://img.shields.io/badge/LangChain-161b22?style=flat-square&logo=langchain&logoColor=8B949E) -->
 
-<img src="https://github-readme-stats-tchernodawda.vercel.app/api?username=tchernodawda&show_icons=true&theme=github_dark&hide_border=true&title_color=4493f8&icon_color=4493f8&text_color=8B949E&bg_color=0d1117&include_all_commits=true&count_private=true&cache_seconds=86400&rank_icon=github&hide_title=false" width="49%"/><img src="https://github-readme-streak.onrender.com/?user=tchernodawda&theme=github-dark-blue&hide_border=true&ring=4493f8&fire=4493f8&currStreakLabel=4493f8&sideNums=4493f8&currStreakNum=4493f8&sideLabels=8B949E&dates=8B949E&stroke=4493f8&cache_seconds=86400" width="49%"/>
+<img src="https://github-readme-stats-tchernodawda.vercel.app/api?username=tchernodawda&show_icons=true&theme=github_dark&hide_border=true&title_color=4493f8&icon_color=4493f8&text_color=8B949E&bg_color=0d1117&include_all_commits=true&count_private=true&cache_seconds=86400&rank_icon=github&hide_title=false" width="49%"/><img src="https://github-readme-streak-stats-tchernodawda.vercel.app/?user=tchernodawda&theme=github-dark-blue&hide_border=true&ring=8B949E&fire=8B949E&currStreakLabel=8B949E&cache_seconds=86400" width="49%"/>
 
 
 
