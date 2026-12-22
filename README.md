@@ -67,7 +67,7 @@
 
 <div align="center">
 
-<img src="https://github-readme-stats-tchernodawda.vercel.app/api?username=tchernodawda&show_icons=true&theme=github_dark&hide_border=true&title_color=4493f8&icon_color=4493f8&text_color=8B949E&bg_color=0d1117&include_all_commits=true&count_private=true&cache_seconds=86400&rank_icon=github&hide_title=false" width="57%"/><img src="https://github-readme-stats-tchernodawda.vercel.app/api/top-langs/?username=tchernodawda&layout=compact&theme=github_dark&hide_border=true&title_color=4493f8&text_color=8B949E&bg_color=0d1117&cache_seconds=86400" width="42.5%"/> 
+<img src="https://github-readme-stats-tchernodawda.vercel.app/api?username=tchernodawda&show_icons=true&theme=github_dark&hide_border=true&title_color=4493f8&icon_color=4493f8&text_color=8B949E&bg_color=0d1117&include_all_commits=true&count_private=true&cache_seconds=86400&rank_icon=github&hide_title=false&v=3" width="57%"/><img src="https://github-readme-stats-tchernodawda.vercel.app/api/top-langs/?username=tchernodawda&layout=compact&theme=github_dark&hide_border=true&title_color=4493f8&text_color=8B949E&bg_color=0d1117&cache_seconds=86400&v=3" width="42.5%"/> 
 
 </div>
 
